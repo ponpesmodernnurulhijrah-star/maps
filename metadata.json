@@ -1,0 +1,6 @@
+{
+  "name": "StrataWalk",
+  "description": "Walkable half-day city tour assistant powered by real-time Google Maps data that sequences nearby landmarks, cafes, and viewpoints based on your available time.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
